@@ -1,0 +1,355 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    background-color: #3e2a1e;
+    padding: 0 20px; 
+    height: 40px; 
+    overflow: hidden;
+}
+
+.logo2,
+.logo3 {
+    height: 30px;
+    display: flex;
+    align-items: center;
+}
+
+.logo2 img,
+.logo3 img {
+    max-height: 100%;  
+    width: auto;
+    height: auto;
+}
+
+.menuprincipal {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #7e5b4e;
+    padding: 5px 0;
+}
+
+.menuprincipal, li, a, ul {
+    text-decoration: none;
+    list-style: none;
+}
+
+.menuprincipal > li > a {
+    color: #000000;
+    padding: 10px 15px;
+    display: block;
+    font-weight: bold;
+}
+
+.submenu {
+    display: none;
+    position: absolute;
+    top: 100%; 
+    left: 0;
+    background-color: #7e5b4e;
+    min-width: 180px;
+    box-shadow: 4px 4px 4px rgba(0,0,0,0.2);
+    z-index: 1000;
+}
+
+.menuprincipal li:hover .submenu {
+    display: block;
+}
+
+.submenu li a {
+    color: #000000;
+    padding: 10px 15px;
+    display: block;
+    white-space: nowrap;
+}
+
+.submenu li a:hover {
+    background-color: #f2e2c4;
+}
+
+.menuprincipal li {
+    position: relative;
+}
+
+section {
+    background-color: #b59c78;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    padding: 100px;
+}
+
+h1 {
+    display: grid;
+    align-items: center;
+    text-align: start;
+    padding: 10px;
+    font-size: 80px;
+    color: #f2e2c4;
+    font-family: "Chewy", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    text-shadow: 2px 2px 10px rgb(0, 0, 0);
+}
+
+p {
+    text-align: center;
+    padding: 20px;
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+    font-family: "Chewy", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    border: solid;
+    border-color: rgb(51, 38, 38);
+    box-shadow: 2px 2px 10px rgb(0, 0, 0);
+    border-radius: 10px;
+    background-color: #3e2a1e;
+}
+
+.productos {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 30px;
+    padding: 30px;
+    background-color: #d6c3a4;
+    background-size: contain;
+    background-position: center center;
+    background-attachment: fixed;
+}
+
+.cards {
+    flex: 1 1 30%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: #7e5b4e;
+    color: white;
+    padding: 20px;
+    border: 2px solid rgb(255, 255, 255);
+    border-radius: 8px;
+    text-align: center;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+.cards img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    transition: transform 0.3s ease;
+}
+
+.cards img:hover {
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+.descripcion {
+    color: #fff;
+    font-size: 13px;
+    margin: 10px 0;
+    font-family: "Montserrat", sans-serif;
+}
+
+.precio {
+    color: #fff;
+    font-size: 30px;
+    margin: 10px 0;
+    font-family: "Montserrat", sans-serif;
+}
+
+.cards button {
+    background-color: #3e2a1e;
+    color: #fff;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 20px;
+    transition: background-color 0.3s ease;
+    font-family: "Montserrat", sans-serif;
+}
+
+.cards button:hover {
+    background-color: #333;
+}
+
+h2 {
+    text-align: center;
+    background-color: #3e2a1e;
+    color: #ffffff;
+    font-size: 30px;
+    padding: 5px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.reseñas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 10px;
+    padding: 10px;
+    background-color: #7e5b4e;
+}
+
+.reseña {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: #7e5b4e;
+    margin: auto;
+}
+
+section, h3, .nombre {
+    font-size: 20px;
+    font-family: "Montserrat", sans-serif;
+    color: #ffffff;
+    padding: 10px;
+    text-shadow: 2px 2px 2px #534e4e;
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+    text-align: center;
+}
+
+.reseña , .opinion, p{
+    font-size: 20px;
+    font-family: "Montserrat", sans-serif;
+    color: #ffffff;
+    text-align: center;
+}
+
+#contacto,
+.mapa {
+    display: flex;
+    justify-content: center;
+    padding: 15px 20px;
+    background-color: #7e5b4e;
+    border-radius: 5px;
+}
+
+h3 {
+    color: #ffffff;
+    text-align: center;
+}
+
+.mapa {
+    display: block;
+    margin: 0 auto
+}
+
+#contacto form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    max-width: 800px;
+    padding: 30px;
+    border-radius: 10px;
+    border: 6px ridge #ffffff;
+    box-shadow: 4px 4px 8px rgba(255, 255, 255, 0.2);
+    background-color: #3e2a1e;
+}
+
+#contacto input,
+#contacto textarea {
+    font-family: "Montserrat", sans-serif;
+    font-size: 16px;
+    padding: 12px;
+    border: 2px solid #ffffff;
+    border-radius: 6px;
+    background-color: #d6c3a4;
+    color: #ffffff;
+    width: 100%;
+    box-sizing: border-box;
+    transition: border-color 0.3s;
+}
+
+#contacto button {
+    font-size: 16px;
+    padding: 12px;
+    background-color: #ffffff;
+    color: black;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#contacto button:hover {
+    background-color: #301717;
+    color: white;
+}
+
+footer {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+footer,
+.a, h5 {
+    background-color: #3e2a1e;
+    text-decoration: none;
+    padding: 10px;
+    font-size: 15px;
+    color: #ffffff;
+    font-family: "Chewy", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+
+img {
+    width: 30px;
+    height: auto;
+}
+
+@media (max-width: 768px) {
+    #contacto form {
+        padding: 20px;
+        max-width: 95%;
+    }
+
+    #contacto input,
+    #contacto textarea,
+    #contacto button {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    .mapa {
+        width: 100%;
+        height: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    #contacto form {
+        gap: 10px;
+        padding: 15px;
+    }
+
+    #contacto input,
+    #contacto textarea,
+    #contacto button {
+        font-size: 13px;
+        padding: 8px;
+    }
+
+    .mapa {
+        width: 100%;
+        height: 200px;
+    }
+}

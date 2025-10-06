@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Pre Entrega</title>
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bungee+Spice&family=Chewy&family=Exo:ital,wght@0,100..900;1,100..900&family=Gugi&family=Libertinus+Keyboard&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Rubik+Glitch&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo2">
+            <img class="logo2" src="./img/logo2.png" alt="logo2">
+        </div>
+        <div class="logo3">
+            <img class="logo3" src="./img/logo3.png" alt="logo3">
+        </div>
+    </header>
+
+    <nav>
+        <ul class="menuprincipal">
+            <li><a href="#quienes-somos">QUIENES SOMOS</a></li>
+            <li><a href="#donde-nos-encontras">DONDE NOS ENCONTRAS</a></li>
+            <li>
+                <a href="#boton3">CHOCOLATES</a>
+                <ul class="submenu">
+                    <li><a href="#cacao-con-leche">CACAO CON LECHE</a></li>
+                    <li><a href="#al-70%-de-cacao">AL 70% DE CACAO</a></li>
+                </ul>
+            </li>
+            <li><a href="#reseñas">RESEÑÁS</a></li>
+            <li><a href="#contacto">CONTACTO</a></li>
+        </ul>
+    </nav>
+
+    <section class="boton1" id="quienes-somos">
+        <h1>QUIENES SOMOS</h1>
+        <p>Chocolates Namy’s nació del sueño de compartir momentos únicos a través del sabor del verdadero chocolate artesanal. Todo comenzó en una pequeña cocina familiar, donde la pasión por la calidad y la creatividad se unieron para dar vida a nuestras primeras recetas.</p>
+    </section>
+
+    <h2 id="cacao-con-leche">CACAO CON LECHE</h2>
+
+    <section class="productos boton3">
+        <article class="cards">
+            <img src="./img/chocolates/chocolate1.jpg" alt="chocolate 1">
+            <div class="informacion">
+                <h3>Chocolate con Leche 35% de Cacao con Dulce de Leche</h3>
+                <p class="descripcion">Tableta Chocolate con Leche 35% de Cacao</p>
+                <p class="precio">$ 3.570</p>
+                <button type="button">AÑADIR AL CARRITO</button>
+            </div>
+        </article>
+        <article class="cards">
+            <img src="./img/chocolates/chocolate2.jpg" alt="chocolate 2">
+            <div class="informacion">
+                <h3>Chocolate con Leche 35% de Cacao</h3>
+                <p class="descripcion">Tableta Chocolate con Leche 35% de Cacao</p>
+                <p class="precio">$ 4.900</p>
+                <button type="button">AÑADIR AL CARRITO</button>
+            </div>
+        </article>
+        <article class="cards">
+            <img src="./img/chocolates/chocolate3.jpg" alt="chocolate 3">
+            <div class="informacion">
+                <h3>Chocolate con Leche 35% con Almendras</h3>
+                <p class="descripcion">Tableta Chocolate con Leche 35% con Almendras</p>
+                <p class="precio">$ 7.800</p>
+                <button type="button">AÑADIR AL CARRITO</button>
+            </div>
+        </article>
+    </section>
+
+    <h2 id="al-70%-de-cacao">AL 70% DE CACAO</h2>
+
+    <section class="productos boton3">
+        <article class="cards">
+            <img src="./img/chocolates/chocolate4" alt="chocolate 4">
+            <div class="informacion">
+                <h3>Chocolate Negro 70% Ecuador</h3>
+                <p class="descripcion">Tableta Chocolate Negro 70% de Cacao Origen Esmeraldas</p>
+                <p class="precio">$ 5.570</p>
+                <button type="button">AÑADIR AL CARRITO</button>
+            </div>
+        </article>
+        <article class="cards">
+            <img src="./img/chocolates/chocolate5" alt="chocolate 5">
+            <div class="informacion">
+                <h3>Big Cake - Mousse 70%</h3>
+                <p class="descripcion">Rinde: 6/8 Porciones 1100gr 16 x 5cm</p>
+                <p class="precio">$ 6.700</p>
+                <button type="button">AÑADIR AL CARRITO</button>
+            </div>
+        </article>
+        <article class="cards">
+            <img src="./img/chocolates/chocolate6" alt="chocolate 6">
+            <div class="informacion">
+                <h3>Chocolate Negro 70% Maya con Chiles</h3>
+                <p class="descripcion">Tableta Chocolate Negro 70% Maya con Chiles</p>
+                <p class="precio">$ 7.400</p>
+                <button type="button">AÑADIR AL CARRITO</button>
+            </div>
+        </article>
+    </section>
+
+    <h2>RESEÑÁS</h2>
+
+    <section class="reseñas" id="reseñas">
+        <div class="reseña">
+            <h3 class="nombre">Ana Ramirez</h3>
+            <p class="opinion">Me encanta como trabajan!!</p>
+        </div>
+        <div class="reseña">
+            <h3 class="nombre">Juana Darza</h3>
+            <p class="opinion">Primera compra y volvería a comprar!</p>
+        </div>
+        <div class="reseña">
+            <h3 class="nombre">Julieta Dominguez</h3>
+            <p class="opinion">La atención al cliente es super rápida.</p>
+        </div>
+    </section>
+
+    <h2>CONTACTO</h2>
+
+    <section id="contacto">
+        <form action="https://formspree.io/f/xanpozld" method="post">
+            <input type="text" placeholder="Tu nombre" name="nombre" required>
+            <input type="email" placeholder="Tu correo" name="correo" required>
+            <textarea name="mensaje" placeholder="Tu mensaje" required></textarea>
+            <button type="submit">Enviar</button>
+            <h3>Visítanos en:</h3>
+            <iframe class="mapa" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13123.869830307262!2d-58.42875065322204!3d-34.68077078364921!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bccde1e6443ec1%3A0x9f1de9a8f870ba27!2sCANDY%20S%26R!5e0!3m2!1ses-419!2sar!4v1756519177096!5m2!1ses-419!2sar" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </section>
+
+    <footer id="donde-nos-encontras">
+        <img src="./img/footer/Instagram.png" width="15" height="15">
+        <a class="a" href="https://www.instagram.com/roxana_purpura/" target="_blank"> Instagram</a>
+        <img src="./img/footer/maps.png" width="15" height="15">
+        <a class="a" href="https://www.google.com/maps" target="_blank" rel="noopener noreferrer"> Ubicación</a>
+        <h5>©2025 CHOCOLATES NAMY'S, Todos Los Derechos Reservados</h5>
+    </footer>
+
+</body>
+
+</html>
